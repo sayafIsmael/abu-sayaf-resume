@@ -1,0 +1,92 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[letterpaper,left=.55in,right=.55in,top=.31in,bottom=.42in]{geometry}
+\usepackage{fontspec}
+\setmainfont{Latin Modern Roman}
+\usepackage{xcolor}
+\definecolor{resumeBlue}{HTML}{26428B}
+\usepackage[colorlinks=true,urlcolor=resumeBlue,linkcolor=resumeBlue]{hyperref}
+\usepackage{enumitem}
+\usepackage{microtype}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\baselineskip}{13.32pt}
+\linespread{1.12}
+\setlist[itemize]{leftmargin=22pt,labelsep=5pt,itemsep=4pt,topsep=4pt,parsep=0pt,partopsep=0pt,label=\textbullet}
+\newcommand{\sect}[1]{\par\vspace{9pt}{\bfseries #1}\par\vspace{2pt}{\color{resumeBlue}\hrule height .3pt}\vspace{3pt}}
+\newcommand{\entry}[4]{\par\noindent\textbf{#1}\hfill\textit{#2}\par\noindent #3\hfill{\small #4}\par}
+\newcommand{\proj}[3]{\par\vspace{5pt}\noindent\textbf{#1}\hspace{4pt}#2\par\textit{#3}\par}
+\input{profile.tex}
+\begin{document}
+\begin{center}
+{\fontsize{21}{23}\selectfont\bfseries \ResumeName}\par
+\vspace{1pt}
+{\small \ResumeHeadline}\par
+\vspace{2pt}
+{\color{resumeBlue}\href{tel:+8801332106696}{+880 1332 106696} \quad|\quad \href{mailto:abusayafcontact@gmail.com}{abusayafcontact@gmail.com} \quad|\quad \href{https://www.abusayaf.online/}{Portfolio} \quad|\quad \href{https://www.linkedin.com/in/abu-sayaf-a92136174/}{LinkedIn}}\par
+{\small Dhaka, Bangladesh}
+\end{center}
+\vspace{-11pt}
+\sect{Summary}
+Senior software engineer and architect with 10+ years of experience building full-stack applications, multi-tenant SaaS products, scalable backend services, and AI-enabled workflows. Combines hands-on engineering with system design, cloud architecture and cybersecurity to take products from requirements and architecture through delivery. Experienced in international remote teams, independent product development, and end-to-end technical ownership.
+
+\sect{Education}
+\entry{\EducationSchool}{\EducationDates}{\EducationDegree}{\EducationLocation}
+
+\sect{Work Experience}
+\entry{Glass - Software Engineer (Full-Stack)}{Feb 2025 -- Jul 2026}{Silicon Valley GovTech startup}{United States (Remote)}
+\begin{itemize}
+\item Built the Municipality of Sahuayo procurement portal end to end, enabling role-based permissions, digital signatures, administrative review, and approval workflows. The platform launched in Mexico in September 2025 and Glass and Sahuayo received Premio ANAC recognition.
+\item Contributed to G-Commerce across system architecture, backend, and frontend integrations, delivering RFQ, vendor and supplier modules, purchasing workflows, and product reviews for a public-sector marketplace.
+\item Engineered major Glass Pay workflows, including queue-based bulk payouts, payment status tracking, and a payee portal for claiming eligible payments. The product launched with Iowa State University as its first partner.
+\item Contributed to AI-assisted procurement data workflows for Glass Master Catalog, built with ASG Puerto Rico. The product received the 2026 Smartest AI Buy Award from the Center for Civic Futures.
+\end{itemize}
+\vspace{4pt}
+\entry{Upwork - Freelance Software Engineer (Full-Stack)}{Jan 2021 -- Apr 2025}{International client projects}{Remote}
+\begin{itemize}
+\item Delivered web and mobile applications for international clients using React, Next.js, React Native, Node.js, NestJS, SQL, cloud infrastructure, and third-party APIs.
+\item Earned Upwork Top Rated recognition and over \$40,000 in freelance earnings while owning requirements, technical decisions, implementation, and ongoing product iterations directly with clients.
+\end{itemize}
+\vspace{4pt}
+\entry{BajuTech - Founder / Product Architect}{Independent product portfolio}{Commerce, automation, and customer support SaaS}{Dhaka, Bangladesh}
+\begin{itemize}
+\item Architected multi-tenant commerce and customer engagement products, covering merchant operations, storefronts, catalogs, order management, inventory, and unified messaging.
+\item Designed modular services with TypeScript, Next.js, PostgreSQL, Redis, and event-driven workers for payments, courier coordination, and inbox automation.
+\item Built integrations with messaging platforms, payment gateways, and delivery providers; established tenant-aware data models, access controls, and service boundaries.
+\item Developed AI-assisted customer workflows with product-context retrieval, guided conversations, draft order creation, and human handoff while prioritizing operational cost, data correctness, and maintainability.
+\end{itemize}
+
+\newpage
+\sect{Projects}
+\proj{BajuTech Commerce}{\href{https://commerce.bajutech.com/}{commerce.bajutech.com}}{AI-integrated commerce solutions / Multi-tenant SaaS}
+\begin{itemize}
+\item Designed a commerce platform supporting branded storefronts, product catalogs and variants, inventory management, orders, and merchant operations.
+\item Connected order and inventory workflows with cash on delivery, payment gateways, and courier tracking; designed modular services for asynchronous processing and integration resilience.
+\end{itemize}
+\proj{BajuTech Inbox}{\href{https://inbox.bajutech.com/}{inbox.bajutech.com}}{AI-integrated automation and customer service}
+\begin{itemize}
+\item Built a shared omnichannel inbox for Messenger, Instagram and WhatsApp, allowing customer conversations to use catalog and inventory context.
+\item Connected AI-assisted replies to draft order capture and implemented staff handoff controls and test conversations for safer rollout.
+\item Explored visual product retrieval using CLIP/SigLIP image representations and perceptual hashing to match customer-supplied images with catalog candidates.
+\end{itemize}
+\proj{Gronthik}{\href{https://gronthik.com/}{gronthik.com}}{Online bookstore and publishing commerce}
+\begin{itemize}
+\item Contributed to an e-commerce bookstore experience supporting book discovery, catalog navigation, and online ordering.
+\end{itemize}
+\proj{JoBike}{}{Smart bicycle ride-sharing mobile application}
+\begin{itemize}
+\item Worked on a React Native ride-sharing application featuring bicycle discovery, QR-based access, digital wallet, and ride tracking.
+\end{itemize}
+\proj{System Design Lab}{\href{https://github.com/sayafIsmael/system-design-lab}{GitHub}}{System design and architecture practice repository}
+\begin{itemize}
+\item Created a collection of ten system design scenarios with MVP implementations, demonstrating architectural thinking and practical software engineering.
+\end{itemize}
+\sect{Skills}
+\begin{itemize}
+\item \textbf{Full-Stack Engineering:} TypeScript, JavaScript, React, Next.js, React Native, Node.js, NestJS, Hono, REST APIs, third-party integrations.
+\item \textbf{System Architecture \& Data:} System Design, Distributed Systems, Microservices, Multi-Tenant SaaS, Event-Driven Architecture, PostgreSQL, Redis, Queues, Caching.
+\item \textbf{Applied AI \& Automation:} LLM Integrations, RAG, Embeddings, AI Agents, Tool/Function Calling, Workflow Automation, Human-in-the-Loop Design.
+\item \textbf{Cloud, Security \& Quality:} AWS, Docker, Cloudflare, Linux, CI/CD, Observability, Performance Optimization, OAuth/OIDC, RBAC, OWASP.
+\item \textbf{Engineering Ownership:} End-to-End Product Engineering, Architecture Reviews, Technical Trade-offs, Integration Design, Code Review, Cross-functional Collaboration.
+\end{itemize}
+\end{document}
