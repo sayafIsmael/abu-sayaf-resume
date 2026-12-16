@@ -4,11 +4,11 @@ A clean, two-page, text-based LaTeX resume. The source uses standard LaTeX packa
 
 ## Maintain
 
-- `profile.tex`: name, headline and education; the headline and education are provisional pending verification against LinkedIn.
+- `profile.tex`: name, headline and education; headline and education transcribed from the LinkedIn profile screenshot supplied on December 16, 2026.
 - `resume.tex`: layout, summary, work experience, projects, skills, and contact links.
 - `resume.pdf`: generated output (not hand-edited).
 
-The work experience order is Glass, Upwork, BajuTech.
+The work experience order is Glass, Upwork, SmartBooking, Genex Digital, and BajuTech (last by request).
 
 ## Build locally
 
