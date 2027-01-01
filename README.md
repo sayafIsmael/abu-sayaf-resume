@@ -1,6 +1,6 @@
 # Abu Sayaf — Resume
 
-A clean, two-page, text-based LaTeX resume. The source uses standard LaTeX packages, Latin Modern Roman fonts, plain headings, and hyperlinkable contact/project information.
+A clean, one-page, ATS-friendly, text-based LaTeX resume. The source uses standard LaTeX packages, Latin Modern Roman fonts, plain headings, and hyperlinkable contact/project information.
 
 ## Maintain
 
@@ -9,7 +9,7 @@ A clean, two-page, text-based LaTeX resume. The source uses standard LaTeX packa
 - `abu-sayaf-cover-letter.tex`: editable cover letter.
 - `resume.pdf` and `abu-sayaf-cover-letter.pdf`: generated PDFs.
 
-Work experience is reverse chronological by end date: BajuTech, Glass, Upwork, SmartBooking, Genex Digital.
+Work experience is reverse chronological by end date: BajuTech, Glass, Upwork, then earlier roles on one line. Keep it to one page: cut words instead of shrinking the type or margins. The previous two-page version is in the Git history. Copy `resume.pdf` to the website as `public/Abu_Sayaf_CV_2026.pdf` after each change.
 
 ## Build locally
 
@@ -38,4 +38,4 @@ Upload both `resume.tex` and `profile.tex` to a blank Overleaf project. Set the 
 
 ## Validation
 
-Open the PDF at normal size and check the two pages for text wrapping and alignment. Use `pdftotext -layout resume.pdf -` to confirm all text is selectable and extracted in the intended order.
+Open the PDF at normal size and check the page for text wrapping and alignment. Use `pdftotext -layout resume.pdf -` to confirm all text is selectable and extracted in the intended order.
